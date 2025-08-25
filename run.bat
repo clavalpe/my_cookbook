@@ -1,0 +1,3 @@
+@echo off
+echo Running Docker container...
+docker run -d --name mi-recetario-container -p 8000:8000 mi-recetario

@@ -1,0 +1,3 @@
+@echo off
+echo Stopping Docker container...
+docker stop mi-recetario-container
