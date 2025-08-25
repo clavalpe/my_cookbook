@@ -1,5 +1,5 @@
 [project]
-name = "mi_recetario"
+name = "my_cookbook"
 version = "0.1.0"
 dependencies = [
     "fastapi==0.116.1",
