@@ -1,0 +1,3 @@
+@echo off
+echo Removing Docker image...
+docker rmi mi-recetario

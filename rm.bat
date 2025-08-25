@@ -1,0 +1,3 @@
+@echo off
+echo Removing Docker container...
+docker rm mi-recetario-container

@@ -1,0 +1,3 @@
+@echo off
+echo Showing container logs...
+docker logs -f mi-recetario-container
